@@ -1,0 +1,32 @@
+{
+    "name": "liwenyu/yii2-shentong",
+    "description": "Yii2 神通数据库扩展，提供对神通数据库的完整支持，无需修改现有代码即可兼容",
+    "type": "yii2-extension",
+    "keywords": [
+        "yii2",
+        "shentong",
+        "database",
+        "oscar",
+        "神通数据库"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Auto Generated",
+            "email": "auto@example.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.0",
+        "yiisoft/yii2": ">=2.0.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "liwenyu\\db\\shentong\\": "src/"
+        }
+    },
+    "extra": {
+        "bootstrap": "liwenyu\\db\\shentong\\Bootstrap"
+    }
+}
+
